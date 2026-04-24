@@ -2,19 +2,15 @@
 /* Current date */
 /* EVIDENCE: JS Functions */
 
-
-/* CSS reset rule */
-
 * {
-  margin: 0;
-  padding: 0;
-  box-sizing: border-box;
+	margin: 0;
+	padding: 0;
+	box-sizing: border-box;
+	color-scheme: dark;
 }
 
-/* Define CSS variables */
 :root {
-  --font-size: 16px;
-  --aquamarine: rgb(127, 255, 212);
-  --white: #fff;
-
+	--font-size: 16px;
+	--aquamarine: rgb(127, 255, 212);
+	--white: #fff;
 }
